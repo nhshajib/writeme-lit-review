@@ -1,0 +1,20 @@
+{
+  "name": "writeme-lit-review",
+  "owner": {
+    "name": "nhshajib"
+  },
+  "metadata": {
+    "description": "Claude plugins for writing, synthesizing and reviewing academic literature reviews.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "writeme-lit-review",
+      "source": "./plugins/writeme-lit-review",
+      "description": "Draft literature reviews, synthesize findings from your PDFs into an evidence matrix, and critique existing drafts — with citations kept faithful to real sources.",
+      "version": "0.1.0",
+      "category": "writing",
+      "keywords": ["literature review", "academic writing", "research", "citations", "synthesis"]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "writeme-lit-review",
+  "version": "0.1.0",
+  "description": "Draft literature reviews, synthesize findings from your PDFs into an evidence matrix, and critique existing drafts — with citations kept faithful to real sources.",
+  "author": {
+    "name": "nhshajib"
+  },
+  "repository": "https://github.com/nhshajib/writeme-lit-review",
+  "license": "MIT",
+  "keywords": ["literature review", "academic writing", "research", "citations", "synthesis"]
+}
