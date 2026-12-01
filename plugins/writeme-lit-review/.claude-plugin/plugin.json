@@ -1,7 +1,7 @@
 {
   "name": "writeme-lit-review",
-  "version": "0.1.0",
-  "description": "Draft literature reviews, synthesize findings from your PDFs into an evidence matrix, and critique existing drafts — with citations kept faithful to real sources.",
+  "version": "0.2.0",
+  "description": "Guided literature review: project intake, citation style and framework setup, paper search, one-by-one reading into an Excel evidence matrix, then writing — citing only real sources.",
   "author": {
     "name": "nhshajib"
   },

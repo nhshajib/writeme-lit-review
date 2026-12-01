@@ -1,5 +1,7 @@
 # Review: critiquing and improving a draft
 
+Used in two ways: as the self-check at the end of stage 6, and on its own when the user brings an existing draft (`/lit-critique`). For a self-check, run passes 1–3 and fix the issues directly rather than writing a report.
+
 Goal: give the author a prioritized, actionable critique and, if asked, a revised version. Do not rewrite the author's argument into a different one.
 
 ## 1. Clarify the ask

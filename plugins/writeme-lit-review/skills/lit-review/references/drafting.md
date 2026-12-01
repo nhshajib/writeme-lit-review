@@ -2,7 +2,9 @@
 
 ## Inputs
 
-Best: an evidence matrix and an agreed outline from the Synthesize workflow. Acceptable: a topic plus papers or notes (run a light synthesis first), or an outline plus sources. If the user gives only a topic and no sources, explain that you can draft structure and argument, but that every citation will be a placeholder like `[CITE: evidence that X]` until real sources are supplied or verified. Do not fill these placeholders from memory.
+Write from `project.md` (research questions, framework, style, length), the approved `outline.md`, and the evidence matrix (`matrix.py dump`). Cite only papers that are in the matrix. If a section needs support that the matrix lacks, insert a placeholder like `[CITE: evidence that X]` and list it in the Notes for the author. Never fill a placeholder from memory.
+
+If the user chose a theoretical framework, use it as the lens: introduce it early, and in each theme show how the evidence supports, extends or challenges its constructs.
 
 ## Choose an organizing structure
 

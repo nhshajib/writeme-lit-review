@@ -3,7 +3,7 @@ description: Critique and optionally revise an existing literature review draft
 argument-hint: "[path to draft] [critique|revise]"
 ---
 
-Use the `lit-review` skill, **Review** workflow (load `references/reviewing.md`).
+Use the `lit-review` skill's critique workflow (load `references/reviewing.md`).
 
 Draft and instructions: $ARGUMENTS
 

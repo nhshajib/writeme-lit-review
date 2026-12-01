@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Claude plugins for writing, synthesizing and reviewing academic literature reviews.",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "writeme-lit-review",
       "source": "./plugins/writeme-lit-review",
-      "description": "Draft literature reviews, synthesize findings from your PDFs into an evidence matrix, and critique existing drafts — with citations kept faithful to real sources.",
-      "version": "0.1.0",
+      "description": "Guided literature review: project intake, citation style and framework setup, paper search, one-by-one reading into an Excel evidence matrix, then writing — citing only real sources.",
+      "version": "0.2.0",
       "category": "writing",
       "keywords": ["literature review", "academic writing", "research", "citations", "synthesis"]
     }
