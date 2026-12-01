@@ -2,6 +2,8 @@
 
 **A Claude assistant that helps you write a literature review, step by step.**
 
+### 🌐 [Visit the website →](https://nhshajib.github.io/writeme-lit-review/)
+
 Tell it about your research. It asks a few questions, reads your papers one at a time, keeps its notes in an Excel sheet, and then writes the review from those notes in your citation style.
 
 It never makes up papers or findings. Everything it writes can be traced back to a paper you gave it, down to the page number.
@@ -241,6 +243,12 @@ plugins/writeme-lit-review/
     scripts/matrix.py                    create and update evidence-matrix.xlsx
     scripts/search_papers.py             OpenAlex search (no API key)
     assets/project-template.md
+```
+
+The website lives in `docs/` (served by GitHub Pages). After changing the skill, rebuild the claude.ai download:
+
+```bash
+cd plugins/writeme-lit-review/skills && rm -f ../../../docs/lit-review.zip && zip -qr ../../../docs/lit-review.zip lit-review -x '*/__pycache__/*'
 ```
 
 Validate after changes:
